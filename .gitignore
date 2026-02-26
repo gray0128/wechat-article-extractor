@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Output directories
+wechat_article_*/
+
+# Screenshots
+screenshot*.png
+screenshot*.jpg
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.swp
+*~
